@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Saved model weights
+*.h5
+
+# Editor
+.vscode/
